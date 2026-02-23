@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi 👋 I'm Shreya Katiyar
 
-<!--
-**Sakura-uic/Sakura-uic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Student  
+💻 Web Developer (React, JavaScript)  
+📊 Exploring Data Science & Machine Learning  
+🧠 Practicing DSA in Java  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Currently Working On
+- Instructor LMS Dashboard (React)
+- Telco Customer Churn ML Project
+- DSA Problem Solving (Java)
+
+---
+
+## 🛠️ Tech Stack
+- 💻 Languages: Java, Python, JavaScript
+- 🌐 Frontend: HTML, CSS, React
+- 📊 Data: Pandas, NumPy, Matplotlib
+- 🗄️ Database: MySQL
+- 🔧 Tools: Git, GitHub
+
+---
+
+## 📈 Goals 2026
+- Crack a Product-Based Internship
+- Master Data Structures & Algorithms
+- Build 5 Strong Portfolio Projects
+
+---
+
+⭐ Feel free to explore my repositories!
